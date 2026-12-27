@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rupesh-raj-ai.github.io/tiktok-insight-editor/sitemap.xml
